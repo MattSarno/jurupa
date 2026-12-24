@@ -19,7 +19,7 @@ jurupa/
 ├── AGENTS.md            the rules and the project map
 ├── .agents/skills/      shared skills
 ├── docs/
-│   ├── development.md   how work flows
+│   ├── development.md   how I want code written
 │   ├── project-docs.md  what each doc in a project holds
 │   └── adr/             decisions that span projects
 ├── scratch/             a throwaway workspace for agents (gitignored)
