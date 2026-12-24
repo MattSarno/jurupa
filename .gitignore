@@ -1,0 +1,9 @@
+# Each project is its own git repo
+/projects/
+
+# Throwaway workspace for agents
+/scratch/
+
+# Local Claude Code files
+/.claude/settings.local.json
+/.claude/worktrees/
