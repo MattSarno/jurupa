@@ -1,0 +1,36 @@
+# Jurupa
+
+Welcome to Jurupa, Matt's home base for programming and the entry point for every session.
+
+It keeps the shared parts in one place: the skills, the workflow, and the decisions that span every project. This leaves each project focused on what is unique to it.
+
+Always start from this directory, even when a task targets just one project. Each project lives in `projects/<name>` as its own git repo, so run its git commands from inside that directory. Before working in a project, make sure to read its `AGENTS.md`.
+
+## How we work
+
+Work happens in small loops, so Matt can steer as we go:
+
+1. **Design:** work out a rough plan together before writing any code. Use the `pathfind` skill when the path is not clear.
+2. **Build:** implement one small piece of the plan, then stop.
+3. **Review:** Matt reviews it, then asks for changes or throws it out and we go again.
+4. **Commit:** once Matt approves it, commit it and start the next piece.
+
+The backlog is in Pando. Each task is one chunk of work, linked to the project it belongs to.
+
+## Rules
+
+Ask Matt before you:
+- Change an existing test to get code to pass.
+- Change CI/CD.
+- Add to or change a project's structure.
+- Add a dependency. The goal is few to none, so show what it would take to do it without one.
+
+## Commits
+
+- Always use Conventional Commits, all lowercase: `type: description`. For example, `docs: add readme`.
+- Never add a `Co-Authored-By` trailer.
+
+## Projects
+
+- `projects/pando`: a shared memory server for agents, exposed over MCP. If missing, run `git clone https://github.com/MattSarno/pando.git projects/pando`.
+- `projects/tjikko`: a gardening companion app. If missing, run `git clone https://github.com/MattSarno/tjikko.git projects/tjikko`.
