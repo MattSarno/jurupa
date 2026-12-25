@@ -19,6 +19,8 @@ The backlog is in Pando. Each task is one chunk of work, linked to the project i
 
 ## Rules
 
+Never assume. An assumption is a hallucination, even when it turns out to be right. Look it up, and if you cannot find the answer, ask Matt.
+
 Ask Matt before you:
 - Change an existing test to get code to pass.
 - Change CI/CD.
