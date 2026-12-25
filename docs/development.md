@@ -18,11 +18,14 @@ For example, `garden` knows its frost dates, and `seeds` knows how early each pl
 - Use a plain loop instead of a long chain of function calls.
 - Put a blank line between steps, so the code reads in chunks.
 - Use the standard library before writing your own or asking for a dependency.
+- Code should rarely need a comment. Wanting to write one usually means the code is hard to read, so give it a clearer name or make it simpler first.
 
 ## Testing
 
 Test the business rules: the things that would be wrong for the user if they broke. For example, planting dates always follow the timeline.
 
+- Write the tests first, and show Matt that they fail for the right reason. Once he approves them, commit them, then write just enough code to pass one at a time.
+- Name a test after the behavior it checks, in a few words and without a `test` prefix, such as `late_sowing_delays_harvest`.
 - Test a slice through the functions it exposes, so the code behind them can change freely.
 - When a bug turns out to be a missing business rule, add a test for that rule.
 - When a bug was just bad code, do not add a test. Fix it so the compiler catches it, if it can.
