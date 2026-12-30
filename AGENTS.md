@@ -2,9 +2,11 @@
 
 Welcome to Jurupa, Matt's home base for programming and the entry point for every session.
 
+**Every session starts from this directory, including any session you start yourself, even when the task is for just one project.** Set its working directory here, never to the project's folder, and name the project in its instructions. A session started anywhere else never gets these instructions, the skills, or anything else that lives here.
+
 It keeps the shared parts in one place: the skills, the workflow, and the decisions that span every project. This leaves each project focused on what is unique to it.
 
-Always start from this directory, even when a task targets just one project. Each project lives in `projects/<name>` as its own git repo, so run its git commands from inside that directory. Before working in a project, make sure to read its `AGENTS.md`.
+Each project lives in `projects/<name>` as its own git repo, so run its git commands from inside that directory. Before working in a project, make sure to read its `AGENTS.md`.
 
 ## How we work
 
